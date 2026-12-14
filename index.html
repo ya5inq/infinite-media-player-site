@@ -1,181 +1,46 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Infinite Media Player</title>
-<meta name="description" content="Infinite Media Player — lecteur IPTV. Politique de confidentialité, mentions légales, offre de source LGPL et licences des bibliothèques livrées.">
-<link rel="stylesheet" href="assets/style.css">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Accueil · Infinite Media Player</title>
+<link rel="canonical" href="https://infinite.yasin-avci.workers.dev/">
+<meta http-equiv="refresh" content="0;url=https://infinite.yasin-avci.workers.dev/">
+<style>
+*{box-sizing:border-box}
+html{color-scheme:dark;background:#0b0b0f;color:#fafafc;font:100%/1.5 "Avenir Next",system-ui,sans-serif}
+body{max-width:48rem;margin:0 auto;padding:clamp(20px,5vw,56px) 6% 40px;box-sizing:content-box}
+header,footer,.marque,.fichier{display:flex;align-items:center;gap:14px}
+header,.fichier{justify-content:space-between}
+.marque{gap:9px;font-size:1.55rem;font-weight:700;letter-spacing:-.03em}
+.marque svg{width:45px;height:28px}
+main{padding:clamp(36px,6vw,68px) 0}
+h1{font-size:clamp(2rem,4.7vw,3rem);line-height:1.09;letter-spacing:-.04em;margin:0 0 16px}
+h2{font-size:1.25rem;margin:36px 0 10px}
+p,small,footer{color:#c1c1ce}
+p{max-width:60ch;margin:0 0 20px}
+a{color:inherit;text-underline-offset:4px;display:inline-flex;align-items:center;min-height:44px}
+a:focus,a:hover{color:white;outline:3px solid white;outline-offset:3px;border-radius:6px}
+.marque,.bouton,.fichier{text-decoration:none}
+.bouton{background:#d60d1b;color:white;padding:13px 20px;border-radius:10px;font-weight:700}
+.fichier{padding:14px 18px;background:#19191f;border-radius:10px;margin-bottom:10px;font-weight:700}
+.fichier small{display:block;font-weight:500;font-size:.95rem}
+.fichier svg{width:24px;flex-shrink:0}
+.liens,footer{display:flex;gap:6px 24px;flex-wrap:wrap}
+footer{padding-top:12px;border-top:1px solid #34343e;font-size:.93rem}
+@media(max-width:360px){.fichier{padding:12px}.marque{font-size:1.3rem}}
+</style>
 </head>
 <body>
-
-<header class="site-header">
-  <div class="wrap">
-    <p class="site-name"><a href="index.html">Infinite Media Player</a></p>
-    <nav aria-label="Navigation principale">
-      <ul>
-        <li><a href="index.html" aria-current="page">Accueil</a></li>
-        <li><a href="confidentialite.html">Confidentialité</a></li>
-        <li><a href="mentions-legales.html">Mentions légales</a></li>
-        <li><a href="conditions.html">Conditions</a></li>
-        <li><a href="source.html">Source</a></li>
-        <li><a href="licences.html">Licences</a></li>
-        <li><a href="support.html">Support</a></li>
-        <li><a href="abonnement.html">Abonnement</a></li>
-        <li><a href="telecharger.html">Télécharger</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
-
-<main class="wrap">
-
-<h1>Infinite Media Player</h1>
-
-<p>Infinite est un <strong>lecteur</strong>. Il ne fournit aucun contenu : il lit ce
-que vous lui demandez de lire, auprès du fournisseur que vous avez vous-même
-choisi et que vous avez saisi vous-même. Les chaînes, les films et les séries
-viennent de votre compte, chez votre fournisseur.</p>
-
-<p>L'application ne collecte rien, ne mesure rien et n'envoie rien à son
-éditeur — tant que vous n'avez pas créé de compte d'abonnement. Il n'y a ni
-télémétrie, ni traceur, ni SDK d'analyse, ni publicité, ni rapport de plantage
-automatique. Ce site ne contient ni cookie, ni script d'analyse, ni
-traqueur : il se charge entièrement et fonctionne hors ligne.</p>
-
-<p>Si vous prenez un <a href="abonnement.html">abonnement</a>, l'application
-vous connecte au compte de l'éditeur : c'est le seul endroit où elle lui
-parle, et ce que cela contient est dit en clair dans la <a
-href="confidentialite.html">politique de confidentialité</a>.</p>
-
-<div class="note">
-  <span class="note-title">Pourquoi ces pages existent</span>
-  <p>Les magasins d'applications — Google Play, App Store, Amazon Appstore,
-  Microsoft Store — exigent que l'éditeur publie, à une adresse publique qui
-  répond, plusieurs documents. La LGPL exige, en plus, que la source des
-  bibliothèques livrées soit publiée et que leur licence soit jointe.
-  <strong>Ce site répond à ces deux obligations.</strong></p>
-</div>
-
-<h2>Les documents</h2>
-
-<ul class="documents">
-  <li>
-    <h3><a href="confidentialite.html">Politique de confidentialité</a></h3>
-    <p>Ce que l'application envoie, ce qu'elle garde sur votre appareil, ce
-    qu'elle ne fait pas. En français, puis en anglais.</p>
-    <p>Version publiée : 25 octobre 2026</p>
-  </li>
-  <li>
-    <h3><a href="mentions-legales.html">Mentions légales</a></h3>
-    <p>Les informations que la loi française exige de l'éditeur et de
-    l'hébergeur de ce site (article 1-1 de la loi n° 2004-575).</p>
-  </li>
-  <li>
-    <h3><a href="source.html">Source des bibliothèques livrées</a></h3>
-    <p>L'offre de source au titre de la LGPL : les archives de source, la
-    ligne de compilation exacte, et la marche à suivre pour recompiler
-    l'application avec libmpv.</p>
-  </li>
-  <li>
-    <h3><a href="licences.html">Licences des bibliothèques livrées</a></h3>
-    <p>Les textes de licence complets, tels qu'ils sont livrés dans
-    l'application.</p>
-  </li>
-  <li>
-    <h3><a href="conditions.html">Conditions d'utilisation</a></h3>
-    <p>Ce que l'éditeur peut et ne peut pas faire, ce que l'application
-    garantit, et — c'est important — qu'aucune clause n'interdit la
-    rétro-ingénierie.</p>
-  </li>
-  <li>
-    <h3><a href="support.html">Support et contact</a></h3>
-    <p>Une adresse, un message, et ce qu'il faut y mettre pour obtenir une
-    réponse du premier coup.</p>
-  </li>
-  <li>
-    <h3><a href="telecharger.html">Télécharger</a></h3>
-    <p>Le fichier de l'application pour Android TV et Fire TV, et la façon de
-    l'installer.</p>
-  </li>
-  <li>
-    <h3><a href="abonnement.html">Abonnement</a></h3>
-    <p>Les formules, leur prix, et le compte qui porte votre droit d'accès
-    sur tous vos appareils. Le paiement se fait sur ce site, jamais dans
-    l'application.</p>
-  </li>
-</ul>
-
-<h2>Les bibliothèques livrées</h2>
-
-<p>L'application embarque un moteur de lecture et ses dépendances. Toutes sont
-sous licence libre, et aucune n'est sous licence GPL : le code de
-l'application reste la propriété de son éditeur.</p>
-
-<div class="table-scroll">
-<table>
-  <caption>Bibliothèques natives embarquées, avec leur version exacte et leur licence.</caption>
-  <thead>
-    <tr><th>Composant</th><th>Version</th><th>Licence</th><th>Rôle</th></tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>mpv (via libmpv)</td>
-      <td>0.36.0</td>
-      <td>LGPL v2.1+</td>
-      <td>Le moteur de lecture. Il décode le MPEG-TS, le HLS et le MKV, y
-      compris les codecs qu'AVFoundation ne sait pas lire (HEVC, DTS).</td>
-    </tr>
-    <tr>
-      <td>FFmpeg (dans libmpv)</td>
-      <td>6.0</td>
-      <td>LGPL v3</td>
-      <td>Les décodeurs et les multiplexeurs, embarqués dans libmpv.</td>
-    </tr>
-    <tr>
-      <td>libass</td>
-      <td>0.17.1</td>
-      <td>ISC</td>
-      <td>Le rendu des sous-titres.</td>
-    </tr>
-    <tr>
-      <td>dav1d</td>
-      <td>1.2.1</td>
-      <td>BSD 2 clauses</td>
-      <td>Le décodeur AV1.</td>
-    </tr>
-    <tr>
-      <td>media_kit</td>
-      <td>1.2.6</td>
-      <td>MIT</td>
-      <td>La couche Dart qui pilote libmpv.</td>
-    </tr>
-  </tbody>
-</table>
-</div>
-
-<p>Le texte intégral de chaque licence est dans la page
-<a href="licences.html">Licences</a>. La source, elle, est dans
-<a href="source.html">la page source</a>.</p>
-
-<h2>Le code de l'application</h2>
-
-<p>Le code de l'application n'est pas publié : il n'a pas à l'être. Ce qui est
-sous licence libre, ce sont les bibliothèques listées ci-dessus, et c'est leur
-source qui est publiée — pas celle de l'application.</p>
-
-<p>Cette page correspond à la version <strong>0.1.0</strong> de
-l'application.</p>
-
+<header><a class="marque" href="https://infinite.yasin-avci.workers.dev/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 64" aria-hidden="true"><path d="M56 32 40 14C28 1 8 10 8 30v5c0 20 21 28 33 14L72 12q4-5 10-1l18 13q11 8 0 16L82 53q-6 4-10-1Z" fill="none" stroke="#E50914" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg> Infinite</a><a href="https://infinite.yasin-avci.workers.dev/aide">Aide</a></header>
+<main>
+<h1>Accueil</h1>
+<p>Cette page a changé d’adresse. Si elle ne s’ouvre pas automatiquement, utilisez le lien suivant.</p>
+<a class="bouton" href="https://infinite.yasin-avci.workers.dev/">Continuer sur le site d’Infinite</a>
 </main>
-
-<footer class="site-footer">
-  <div class="wrap">
-    <p>Éditeur : ya5inq</p>
-    <p>Contact : yasin.avci@snowpact.com</p>
-    <p>© 2026 Infinite Media Player — <a href="mentions-legales.html">mentions légales</a> · <a href="confidentialite.html">confidentialité</a> · <a href="conditions.html">conditions</a> · <a href="source.html">source</a> · <a href="licences.html">licences</a> · <a href="support.html">support</a> · <a href="abonnement.html">abonnement</a> · <a href="telecharger.html">téléchargement</a></p>
-  </div>
-</footer>
-
+<footer><a href="https://infinite.yasin-avci.workers.dev/confidentialite">Confidentialité</a><a href="https://infinite.yasin-avci.workers.dev/conditions">Conditions</a><a href="https://infinite.yasin-avci.workers.dev/mentions-legales">Mentions légales</a></footer>
 </body>
 </html>

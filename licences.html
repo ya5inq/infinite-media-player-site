@@ -1,227 +1,46 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Licences des bibliothèques livrées — Infinite Media Player</title>
-<meta name="description" content="Textes de licence complets des bibliothèques embarquées dans Infinite Media Player : mpv, FFmpeg, libass, dav1d, media_kit, Roboto.">
-<link rel="stylesheet" href="assets/style.css">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Licences · Infinite Media Player</title>
+<link rel="canonical" href="https://infinite.yasin-avci.workers.dev/licences">
+<meta http-equiv="refresh" content="0;url=https://infinite.yasin-avci.workers.dev/licences">
+<style>
+*{box-sizing:border-box}
+html{color-scheme:dark;background:#0b0b0f;color:#fafafc;font:100%/1.5 "Avenir Next",system-ui,sans-serif}
+body{max-width:48rem;margin:0 auto;padding:clamp(20px,5vw,56px) 6% 40px;box-sizing:content-box}
+header,footer,.marque,.fichier{display:flex;align-items:center;gap:14px}
+header,.fichier{justify-content:space-between}
+.marque{gap:9px;font-size:1.55rem;font-weight:700;letter-spacing:-.03em}
+.marque svg{width:45px;height:28px}
+main{padding:clamp(36px,6vw,68px) 0}
+h1{font-size:clamp(2rem,4.7vw,3rem);line-height:1.09;letter-spacing:-.04em;margin:0 0 16px}
+h2{font-size:1.25rem;margin:36px 0 10px}
+p,small,footer{color:#c1c1ce}
+p{max-width:60ch;margin:0 0 20px}
+a{color:inherit;text-underline-offset:4px;display:inline-flex;align-items:center;min-height:44px}
+a:focus,a:hover{color:white;outline:3px solid white;outline-offset:3px;border-radius:6px}
+.marque,.bouton,.fichier{text-decoration:none}
+.bouton{background:#d60d1b;color:white;padding:13px 20px;border-radius:10px;font-weight:700}
+.fichier{padding:14px 18px;background:#19191f;border-radius:10px;margin-bottom:10px;font-weight:700}
+.fichier small{display:block;font-weight:500;font-size:.95rem}
+.fichier svg{width:24px;flex-shrink:0}
+.liens,footer{display:flex;gap:6px 24px;flex-wrap:wrap}
+footer{padding-top:12px;border-top:1px solid #34343e;font-size:.93rem}
+@media(max-width:360px){.fichier{padding:12px}.marque{font-size:1.3rem}}
+</style>
 </head>
 <body>
-
-<header class="site-header">
-  <div class="wrap">
-    <p class="site-name"><a href="index.html">Infinite Media Player</a></p>
-    <nav aria-label="Navigation principale">
-      <ul>
-        <li><a href="index.html">Accueil</a></li>
-        <li><a href="confidentialite.html">Confidentialité</a></li>
-        <li><a href="mentions-legales.html">Mentions légales</a></li>
-        <li><a href="conditions.html">Conditions</a></li>
-        <li><a href="source.html">Source</a></li>
-        <li><a href="licences.html" aria-current="page">Licences</a></li>
-        <li><a href="support.html">Support</a></li>
-        <li><a href="abonnement.html">Abonnement</a></li>
-        <li><a href="telecharger.html">Télécharger</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
-
-<main class="wrap">
-
-<h1>Licences des bibliothèques livrées</h1>
-
-<p>Les composants listés ci-dessous sont embarqués dans l'application
-Infinite Media Player. Le texte intégral de chaque licence est reproduit ici,
-sans modification, et est également affiché dans l'application, dans son écran
-« Licences ».</p>
-
-<div class="note">
-  <span class="note-title">Un texte de GPL est-il présent ?</span>
-  <p>Oui, et ce n'est pas contradictoire. La LGPL est une
-  <strong>modification</strong> de la GPL, et elle exige que le texte de la GPL
-  accompagne le sien : sans lui, l'utilisateur ne peut pas savoir à quoi la
-  LGPL s'applique. La présence d'un texte de GPL ne dit
-  <strong>rien</strong> de la licence du binaire, qui reste en LGPL — mpv est
-  compilé avec <code>-Dgpl=false</code>, et FFmpeg sans
-  <code>--enable-gpl</code>.</p>
-</div>
-
-<h2>1. Les bibliothèques livrées</h2>
-
-<div class="table-scroll">
-<table>
-  <caption>Composants embarqués, versions exactes et licence applicable.</caption>
-  <thead>
-    <tr><th>Composant</th><th>Version</th><th>Licence</th><th>Texte</th></tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>mpv (via libmpv)</td>
-      <td>0.36.0</td>
-      <td>LGPL v2.1+</td>
-      <td><a href="licences/mpv-LGPL-2.1.txt">mpv-LGPL-2.1.txt</a></td>
-    </tr>
-    <tr>
-      <td>FFmpeg (dans libmpv)</td>
-      <td>6.0</td>
-      <td>LGPL v3</td>
-      <td><a href="licences/ffmpeg-LGPLv3.txt">ffmpeg-LGPLv3.txt</a></td>
-    </tr>
-    <tr>
-      <td>libass</td>
-      <td>0.17.1</td>
-      <td>ISC</td>
-      <td><a href="licences/libass-ISC.txt">libass-ISC.txt</a></td>
-    </tr>
-    <tr>
-      <td>dav1d</td>
-      <td>1.2.1</td>
-      <td>BSD 2 clauses</td>
-      <td><a href="licences/dav1d-BSD-2.txt">dav1d-BSD-2.txt</a></td>
-    </tr>
-    <tr>
-      <td>media_kit</td>
-      <td>1.2.6</td>
-      <td>MIT</td>
-      <td><a href="licences/media_kit-MIT.txt">media_kit-MIT.txt</a></td>
-    </tr>
-    <tr>
-      <td>Roboto</td>
-      <td>2.138</td>
-      <td>Apache 2</td>
-      <td><a href="licences/Roboto-Apache-2.0.txt">Roboto-Apache-2.0.txt</a></td>
-    </tr>
-  </tbody>
-</table>
-</div>
-
-<h3>mpv 0.36.0 — LGPL v2.1 ou ultérieure</h3>
-
-<p>Le moteur de lecture. Il décode le MPEG-TS, le HLS et le MKV, y compris les
-codecs qu'AVFoundation ne sait pas lire (HEVC, DTS). Il est lié dynamiquement
-sous forme de bibliothèque partagée : <code>Mpv.framework</code> sur macOS et
-iOS, <code>libmpv.so</code> sur Android, <code>libmpv-2.dll</code> sur
-Windows. La compilation est faite avec <code>-Dgpl=false</code> : mpv est donc
-bien en LGPL, et non en GPL.</p>
-
-<p>Texte de licence : <a href="licences/mpv-LGPL-2.1.txt">GNU Lesser General
-Public License, version 2.1</a>.</p>
-
-<h3>FFmpeg 6.0 — LGPL v3</h3>
-
-<p>Les décodeurs et les multiplexeurs, embarqués dans libmpv. La compilation
-est faite sans <code>--enable-gpl</code> et sans <code>--enable-nonfree</code>.
-La mention ci-dessous est obligatoire, et FFmpeg l'exige mot pour mot :</p>
-
-<blockquote>
-<p><strong lang="en">This software uses libraries from the FFmpeg project under
-the LGPLv2.1 and LGPLv3.</strong></p>
-</blockquote>
-
-<p>Texte de licence : <a href="licences/ffmpeg-LGPLv3.txt">GNU Lesser General
-Public License, version 3</a>.</p>
-
-<p>Une précision, pour éviter une confusion : le fichier
-<code>LICENSE.md</code> de FFmpeg dit <em>« Most files in FFmpeg are under the
-GNU Lesser General Public License version 2.1 or later »</em>, et la balise du
-binaire dit <em>« LGPL version 3 or later »</em>. Les deux sont vrais : « v2.1
-<strong>ou plus tard</strong> » inclut la v3. C'est la LGPL v3 qui est jointe,
-parce que c'est elle que la compilation utilise.</p>
-
-<h3>libass 0.17.1 — ISC</h3>
-
-<p>Le rendu des sous-titres.</p>
-
-<p>Texte de licence : <a href="licences/libass-ISC.txt">ISC License</a>.</p>
-
-<h3>dav1d 1.2.1 — BSD 2 clauses</h3>
-
-<p>Le décodeur AV1.</p>
-
-<p>Texte de licence : <a href="licences/dav1d-BSD-2.txt">dav1d — BSD 2
-clauses</a>.</p>
-
-<h3>media_kit 1.2.6 — MIT</h3>
-
-<p>La couche Dart qui pilote libmpv.</p>
-
-<p>Texte de licence : <a href="licences/media_kit-MIT.txt">MIT License</a>.</p>
-
-<p>Une nuance à connaître : le fichier <code>LICENSE.txt</code> des dépôts de
-compilation de media_kit est en MIT, mais il couvre <strong>le script de
-packaging</strong>, pas mpv ni FFmpeg. C'est pourquoi la licence de mpv et de
-FFmpeg est donnée ci-dessus, et non celle de media_kit.</p>
-
-<h3>Roboto 2.138 — Apache 2</h3>
-
-<p>La police des sous-titres. Elle est embarquée dans l'application, parce
-que sur Android la bibliothèque de rendu des sous-titres ne voit pas les
-polices du système : sans ce fichier, les sous-titres ne seraient pas
-dessinés.</p>
-
-<p>Texte de licence : <a href="licences/Roboto-Apache-2.0.txt">Apache License,
-version 2.0</a>.</p>
-
-<h2>2. Les textes qui doivent les accompagner</h2>
-
-<p>Ces quatre textes ne sont pas la licence d'une bibliothèque en particulier :
-ils sont la condition de validité de celles qui le sont.</p>
-
-<div class="table-scroll">
-<table>
-  <caption>Textes joints par obligation de la LGPL.</caption>
-  <thead>
-    <tr><th>Texte</th><th>Pourquoi il est là</th><th>Fichier</th></tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>GNU GPL v2</td>
-      <td>Le texte de la licence GPL v2, que la LGPL 2.1 reprend et modifie. La
-      LGPL exige qu'il accompagne le sien.</td>
-      <td><a href="licences/mpv-GPL-2.txt">mpv-GPL-2.txt</a></td>
-    </tr>
-    <tr>
-      <td>Mentions de droit d'auteur de mpv</td>
-      <td>Les mentions de droit d'auteur de mpv, et l'explication de pourquoi
-      cette compilation est en LGPL et non en GPL.</td>
-      <td><a href="licences/mpv-Copyright.txt">mpv-Copyright.txt</a></td>
-    </tr>
-    <tr>
-      <td>GNU GPL v3</td>
-      <td>Le texte de la licence GPL v3, que la LGPL v3 reprend et modifie.
-      Même obligation que ci-dessus.</td>
-      <td><a href="licences/ffmpeg-GPLv3.txt">ffmpeg-GPLv3.txt</a></td>
-    </tr>
-    <tr>
-      <td>Description de licence de FFmpeg</td>
-      <td>La description de la licence de FFmpeg, telle que le projet la
-      publie : quelles parties sont en GPL, et comment on l'évite.</td>
-      <td><a href="licences/ffmpeg-LICENSE.md">ffmpeg-LICENSE.md</a></td>
-    </tr>
-  </tbody>
-</table>
-</div>
-
-<h2>3. Le code de l'application</h2>
-
-<p>Le code de l'application Infinite Media Player n'est pas sous licence
-libre, et il n'est pas distribué sous une licence libre. Il ne fait pas partie
-de cette liste, et son code n'est pas publié.</p>
-
-<p>Ce qui doit l'être, c'est la source des bibliothèques ci-dessus : elle est
-publiée sur la page <a href="source.html">Source des bibliothèques livrées</a>.</p>
-
+<header><a class="marque" href="https://infinite.yasin-avci.workers.dev/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 64" aria-hidden="true"><path d="M56 32 40 14C28 1 8 10 8 30v5c0 20 21 28 33 14L72 12q4-5 10-1l18 13q11 8 0 16L82 53q-6 4-10-1Z" fill="none" stroke="#E50914" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg> Infinite</a><a href="https://infinite.yasin-avci.workers.dev/aide">Aide</a></header>
+<main>
+<h1>Licences</h1>
+<p>Cette page a changé d’adresse. Si elle ne s’ouvre pas automatiquement, utilisez le lien suivant.</p>
+<a class="bouton" href="https://infinite.yasin-avci.workers.dev/licences">Continuer sur le site d’Infinite</a>
 </main>
-
-<footer class="site-footer">
-  <div class="wrap">
-    <p>Éditeur : ya5inq</p>
-    <p>Contact : yasin.avci@snowpact.com</p>
-    <p>© 2026 Infinite Media Player — <a href="mentions-legales.html">mentions légales</a> · <a href="confidentialite.html">confidentialité</a> · <a href="conditions.html">conditions</a> · <a href="source.html">source</a> · <a href="licences.html">licences</a> · <a href="support.html">support</a> · <a href="abonnement.html">abonnement</a> · <a href="telecharger.html">téléchargement</a></p>
-  </div>
-</footer>
-
+<footer><a href="https://infinite.yasin-avci.workers.dev/confidentialite">Confidentialité</a><a href="https://infinite.yasin-avci.workers.dev/conditions">Conditions</a><a href="https://infinite.yasin-avci.workers.dev/mentions-legales">Mentions légales</a></footer>
 </body>
 </html>

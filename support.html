@@ -1,148 +1,46 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Support — Infinite Media Player</title>
-<meta name="description" content="Support et contact pour Infinite Media Player : où signaler un problème, ce qu'il faut préciser dans le message, et où trouver la source des bibliothèques livrées.">
-<link rel="stylesheet" href="assets/style.css">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Aide · Infinite Media Player</title>
+<link rel="canonical" href="https://infinite.yasin-avci.workers.dev/aide">
+<meta http-equiv="refresh" content="0;url=https://infinite.yasin-avci.workers.dev/aide">
+<style>
+*{box-sizing:border-box}
+html{color-scheme:dark;background:#0b0b0f;color:#fafafc;font:100%/1.5 "Avenir Next",system-ui,sans-serif}
+body{max-width:48rem;margin:0 auto;padding:clamp(20px,5vw,56px) 6% 40px;box-sizing:content-box}
+header,footer,.marque,.fichier{display:flex;align-items:center;gap:14px}
+header,.fichier{justify-content:space-between}
+.marque{gap:9px;font-size:1.55rem;font-weight:700;letter-spacing:-.03em}
+.marque svg{width:45px;height:28px}
+main{padding:clamp(36px,6vw,68px) 0}
+h1{font-size:clamp(2rem,4.7vw,3rem);line-height:1.09;letter-spacing:-.04em;margin:0 0 16px}
+h2{font-size:1.25rem;margin:36px 0 10px}
+p,small,footer{color:#c1c1ce}
+p{max-width:60ch;margin:0 0 20px}
+a{color:inherit;text-underline-offset:4px;display:inline-flex;align-items:center;min-height:44px}
+a:focus,a:hover{color:white;outline:3px solid white;outline-offset:3px;border-radius:6px}
+.marque,.bouton,.fichier{text-decoration:none}
+.bouton{background:#d60d1b;color:white;padding:13px 20px;border-radius:10px;font-weight:700}
+.fichier{padding:14px 18px;background:#19191f;border-radius:10px;margin-bottom:10px;font-weight:700}
+.fichier small{display:block;font-weight:500;font-size:.95rem}
+.fichier svg{width:24px;flex-shrink:0}
+.liens,footer{display:flex;gap:6px 24px;flex-wrap:wrap}
+footer{padding-top:12px;border-top:1px solid #34343e;font-size:.93rem}
+@media(max-width:360px){.fichier{padding:12px}.marque{font-size:1.3rem}}
+</style>
 </head>
 <body>
-
-<header class="site-header">
-  <div class="wrap">
-    <p class="site-name"><a href="index.html">Infinite Media Player</a></p>
-    <nav aria-label="Navigation principale">
-      <ul>
-        <li><a href="index.html">Accueil</a></li>
-        <li><a href="confidentialite.html">Confidentialité</a></li>
-        <li><a href="mentions-legales.html">Mentions légales</a></li>
-        <li><a href="conditions.html">Conditions</a></li>
-        <li><a href="source.html">Source</a></li>
-        <li><a href="licences.html">Licences</a></li>
-        <li><a href="support.html" aria-current="page">Support</a></li>
-        <li><a href="abonnement.html">Abonnement</a></li>
-        <li><a href="telecharger.html">Télécharger</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
-
-<main class="wrap">
-
-<h1>Support — Infinite Media Player</h1>
-
-<p>La seule adresse de contact de l'éditeur :
-<strong><a href="mailto:yasin.avci@snowpact.com">yasin.avci@snowpact.com</a></strong>.
-C'est aussi l'adresse que l'application affiche dans son écran « À propos ».</p>
-
-<h2>🇫🇷 Ce qu'il faut écrire</h2>
-
-<p>Un message de quelques lignes suffit, mais ces quatre éléments font gagner
-un aller-retour :</p>
-
-<ul>
-  <li><strong>La plateforme et la version</strong> — par exemple « macOS 15,
-  Infinite 0.1.0 » ; la version se lit dans « À propos ».</li>
-  <li><strong>Le mode de connexion</strong> — Xtream Codes ou playlist M3U.</li>
-  <li><strong>Ce qui se passe</strong> — le message affiché, ou l'écran vide.</li>
-  <li><strong>Ce qui est attendu</strong> — en une phrase.</li>
-</ul>
-
-<p><strong>N'envoyez jamais votre mot de passe</strong>, ni l'adresse de votre
-serveur de streaming, ni une URL de lecture. Un mot de passe écrit dans un
-courriel est un mot de passe compromis. L'éditeur n'en a pas besoin pour
-diagnostiquer un problème de lecture.</p>
-
-<h2>🇫🇷 Ce que le support peut et ne peut pas faire</h2>
-
-<div class="table-scroll">
-<table>
-  <caption>Le périmètre du support.</caption>
-  <thead>
-    <tr><th>Le support couvre</th><th>Le support ne couvre pas</th></tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>La lecture : décodage, formats, sous-titres, pistes audio, reprise.</td>
-      <td>Le contenu : ce que le fournisseur propose, son abonnement, ses
-      serveurs.</td>
-    </tr>
-    <tr>
-      <td>La connexion : format de l'adresse, identifiant refusé, catalogue
-      vide.</td>
-      <td>La synchronisation d'un serveur que l'éditeur n'exploite pas.</td>
-    </tr>
-    <tr>
-      <td>Les réglages de l'application, la langue, l'interface.</td>
-      <td>La maintenance d'un appareil, d'un système, ou d'un réseau.</td>
-    </tr>
-    <tr>
-      <td>Un plantage, ou un message d'erreur reproductible.</td>
-      <td>Un conseil juridique, fiscal, ou de mise en réseau.</td>
-    </tr>
-  </tbody>
-</table>
-</div>
-
-<p>Le support est assuré par l'éditeur lui-même, en français et en anglais. La
-réponse peut prendre quelques jours&nbsp;: l'éditeur est une seule personne,
-et le support n'est pas un service assuré en permanence.</p>
-
-<h2>🇫🇷 Une question sur la source des bibliothèques</h2>
-
-<p>La source des bibliothèques livrées — mpv, FFmpeg, libass, dav1d —
-est <strong>publiée</strong>, avec la ligne de compilation exacte, dans la page
-<a href="source.html">Source des bibliothèques livrées</a>. Une question de
-droit, de licence ou de rediffribution s'écrit à la même adresse : voir la
-<a href="conditions.html">page des conditions d'utilisation</a>, qui précise
-notamment qu'aucune rétro-ingénierie n'est interdite.</p>
-
-<h2>🇫🇷 Où télécharger</h2>
-
-<ul>
-  <li><strong>Google Play</strong> — téléphone, tablette, Android TV, Google TV.</li>
-  <li><strong>Amazon Appstore</strong> — Fire TV.</li>
-  <li><strong>App Store</strong> — iPhone et iPad.</li>
-  <li><strong>Microsoft Store</strong> — Windows.</li>
-  <li><strong>macOS</strong> — en dehors de l'App Store, en image disque :
-  le fichier est signé et notarisé, et distribué depuis ce site.</li>
-</ul>
-
-<hr>
-
-<h2 lang="en">🇬🇧 English version</h2>
-
-<p lang="en">The publisher's single contact address is
-<strong><a href="mailto:yasin.avci@snowpact.com">yasin.avci@snowpact.com</a></strong> —
-the same address the application shows in « À propos » / About.</p>
-
-<p lang="en"><strong>Never send your password</strong>, nor your streaming
-server's address, nor a playback URL. A password written in an email is a
-compromised password, and the publisher does not need it to diagnose a
-playback problem.</p>
-
-<p lang="en">A useful report states the platform and version (both are shown
-in « À propos » / About), the connection mode (Xtream Codes or M3U playlist),
-what happens — the exact message, or the empty screen — and what you
-expected, in one sentence.</p>
-
-<p lang="en">The source of the bundled libraries — mpv, FFmpeg, libass, dav1d —
-is <strong>published</strong>, with the exact build line, on the
-<a href="source.html">Source of the bundled libraries</a> page. Questions
-about licences or redistribution go to the same address; the
-<a href="conditions.html">terms of use</a> state, in particular, that no
-reverse engineering is prohibited.</p>
-
+<header><a class="marque" href="https://infinite.yasin-avci.workers.dev/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 64" aria-hidden="true"><path d="M56 32 40 14C28 1 8 10 8 30v5c0 20 21 28 33 14L72 12q4-5 10-1l18 13q11 8 0 16L82 53q-6 4-10-1Z" fill="none" stroke="#E50914" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg> Infinite</a><a href="https://infinite.yasin-avci.workers.dev/aide">Aide</a></header>
+<main>
+<h1>Aide</h1>
+<p>Cette page a changé d’adresse. Si elle ne s’ouvre pas automatiquement, utilisez le lien suivant.</p>
+<a class="bouton" href="https://infinite.yasin-avci.workers.dev/aide">Continuer sur le site d’Infinite</a>
 </main>
-
-<footer class="site-footer">
-  <div class="wrap">
-    <p>Éditeur : ya5inq</p>
-    <p>Contact : yasin.avci@snowpact.com</p>
-    <p>© 2026 Infinite Media Player — <a href="mentions-legales.html">mentions légales</a> · <a href="confidentialite.html">confidentialité</a> · <a href="conditions.html">conditions</a> · <a href="source.html">source</a> · <a href="licences.html">licences</a> · <a href="support.html">support</a> · <a href="abonnement.html">abonnement</a> · <a href="telecharger.html">téléchargement</a></p>
-  </div>
-</footer>
-
+<footer><a href="https://infinite.yasin-avci.workers.dev/confidentialite">Confidentialité</a><a href="https://infinite.yasin-avci.workers.dev/conditions">Conditions</a><a href="https://infinite.yasin-avci.workers.dev/mentions-legales">Mentions légales</a></footer>
 </body>
 </html>

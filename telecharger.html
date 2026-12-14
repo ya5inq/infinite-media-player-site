@@ -1,276 +1,52 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Télécharger — Infinite Media Player</title>
-<meta name="description" content="Télécharger l'application Infinite Media Player pour Android TV et Fire TV : le fichier APK signé, et la façon de l'installer.">
-<link rel="stylesheet" href="assets/style.css">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Téléchargements · Infinite Media Player</title>
+<link rel="canonical" href="https://infinite.yasin-avci.workers.dev/applications">
+
+<style>
+*{box-sizing:border-box}
+html{color-scheme:dark;background:#0b0b0f;color:#fafafc;font:100%/1.5 "Avenir Next",system-ui,sans-serif}
+body{max-width:48rem;margin:0 auto;padding:clamp(20px,5vw,56px) 6% 40px;box-sizing:content-box}
+header,footer,.marque,.fichier{display:flex;align-items:center;gap:14px}
+header,.fichier{justify-content:space-between}
+.marque{gap:9px;font-size:1.55rem;font-weight:700;letter-spacing:-.03em}
+.marque svg{width:45px;height:28px}
+main{padding:clamp(36px,6vw,68px) 0}
+h1{font-size:clamp(2rem,4.7vw,3rem);line-height:1.09;letter-spacing:-.04em;margin:0 0 16px}
+h2{font-size:1.25rem;margin:36px 0 10px}
+p,small,footer{color:#c1c1ce}
+p{max-width:60ch;margin:0 0 20px}
+a{color:inherit;text-underline-offset:4px;display:inline-flex;align-items:center;min-height:44px}
+a:focus,a:hover{color:white;outline:3px solid white;outline-offset:3px;border-radius:6px}
+.marque,.bouton,.fichier{text-decoration:none}
+.bouton{background:#d60d1b;color:white;padding:13px 20px;border-radius:10px;font-weight:700}
+.fichier{padding:14px 18px;background:#19191f;border-radius:10px;margin-bottom:10px;font-weight:700}
+.fichier small{display:block;font-weight:500;font-size:.95rem}
+.fichier svg{width:24px;flex-shrink:0}
+.liens,footer{display:flex;gap:6px 24px;flex-wrap:wrap}
+footer{padding-top:12px;border-top:1px solid #34343e;font-size:.93rem}
+@media(max-width:360px){.fichier{padding:12px}.marque{font-size:1.3rem}}
+</style>
 </head>
 <body>
-
-<header class="site-header">
-  <div class="wrap">
-    <p class="site-name"><a href="index.html">Infinite Media Player</a></p>
-    <nav aria-label="Navigation principale">
-      <ul>
-        <li><a href="index.html">Accueil</a></li>
-        <li><a href="confidentialite.html">Confidentialité</a></li>
-        <li><a href="mentions-legales.html">Mentions légales</a></li>
-        <li><a href="conditions.html">Conditions</a></li>
-        <li><a href="source.html">Source</a></li>
-        <li><a href="licences.html">Licences</a></li>
-        <li><a href="support.html">Support</a></li>
-        <li><a href="abonnement.html">Abonnement</a></li>
-        <li><a href="telecharger.html" aria-current="page">Télécharger</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
-
-<main class="wrap">
-
-<h1>Télécharger Infinite Media Player</h1>
-
-<p>Voici le fichier de l'application pour <strong>Android TV</strong> et
-<strong>Fire TV</strong>. Il
-est signé avec la clé de publication — la même que celle qui ira dans le
-Google Play et l'Amazon Appstore : l'installer ici, puis le mettre à jour
-depuis le magasin, ne posera aucun problème.</p>
-
-<p>L'application est <strong>gratuite</strong> et ne demande aucun compte de
-l'éditeur : elle utilise le compte de votre fournisseur.</p>
-
-<h2>🇫🇷 Le bon fichier</h2>
-
-<p><strong>Ce n'est pas deux applications.</strong> C'est la même application,
-compilée deux fois : une fois pour les processeurs 64 bits, une fois pour les
-processeurs 32 bits. <strong>N'installez qu'un seul fichier</strong> — celui
-qui correspond à votre télévision.</p>
-
-<div class="table-scroll">
-<table>
-  <caption>La même application, deux architectures.</caption>
-  <thead>
-    <tr><th>Fichier</th><th>Pour qui</th><th>Taille</th></tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><a href="https://ya5inq.github.io/infinite-media-player-site/arm64.apk"><strong>arm64.apk</strong></a></td>
-      <td>Android TV, Fire Stick <strong>64 bits</strong> — la plupart des modèles</td>
-      <td>32,9 Mo</td>
-    </tr>
-    <tr>
-      <td><a href="https://ya5inq.github.io/infinite-media-player-site/armv7.apk"><strong>armv7.apk</strong></a></td>
-      <td>Fire Stick <strong>32 bits</strong> — les modèles d'entrée de gamme</td>
-      <td>29,7 Mo</td>
-    </tr>
-  </tbody>
-</table>
-</div>
-
-<p>Pour savoir lequel choisir, sur la télé :</p>
-
-<pre><code>adb shell getprop ro.product.cpu.abi</code></pre>
-
-`arm64-v8a` → le premier ; `armeabi-v7a` → le second.
-
-<p>Les sommes de contrôle sont publiées avec les fichiers :
-<a href="https://ya5inq.github.io/infinite-media-player-site/SHA256SUMS">SHA256SUMS</a>.</p>
-
-<h2>🇫🇷 Le lien court</h2>
-
-<p>Les fichiers ci-dessus sont à la racine du site, sous des noms courts : sur
-une télévision, une adresse se tape <strong>à la télécommande</strong>, et
-chaque caractère compte. Ce sont <strong>les mêmes fichiers</strong>, aux
-octets près.</p>
-
-<p>L'adresse complète est
-<code>ya5inq.github.io/infinite-media-player-site/arm64.apk</code> ; Downloader
-accepte de la taper sans le préfixe <code>https://</code>.</p>
-
-<h2>🇫🇷 L'installer</h2>
-
-<h3>Sans ordinateur : l'application « Downloader »</h3>
-
-<p>Fire TV et Fire Stick n'ont pas de magasin d'applications hors Amazon :
-l'application <strong>Downloader</strong> (par AFTVnews, sur l'Amazon
-Appstore) est celle qui sert à installer un fichier téléchargé.</p>
-
-<ol>
-  <li>Sur la télé : *Rechercher* → <strong>Downloader</strong> → *Télécharger*.
-  Ne l'ouvrez pas encore.</li>
-  <li>*Paramètres → Applications → Gérer les applications installées →
-  Downloader → <strong>Installer des applications inconnues</strong> → Autoriser.
-  (Fire OS 8 : la question est posée au moment d'installer ; sur les autres
-  versions, ce réglage doit être donné à l'avance.)</li>
-  <li>Ouvrez Downloader → <strong>Enter URL</strong> → tapez
-  <code>ya5inq.github.io/infinite-media-player-site/arm64.apk</code> → <strong>Download</strong>.</li>
-  <li>Le fichier atterrit dans <em>Downloader / Downloads</em>. Ouvrez-le :
-  Android demande l'autorisation d'installer, puis l'installation démarre.</li>
-</ol>
-
-<p>La même chose, sans installer Downloader : l'application <strong>Files</strong>
-de la télé peut aussi installer un APK téléchargé par le navigateur.</p>
-
-<h3>Depuis le téléphone</h3>
-
-<p>Le téléphone peut servir de clavier à la télévision, ou lui envoyer
-directement le fichier.</p>
-
-<ol>
-  <li>Sur le téléphone, installez l'application officielle
-  <strong>Amazon Fire TV</strong> (Google Play, gratuit). Le téléphone et la
-  télévision doivent être sur le même réseau Wi-Fi.</li>
-  <li>Sur la télé, ouvrez <strong>Downloader</strong> et laissez la case
-  <em>Enter URL</em> prête à recevoir du texte.</li>
-  <li>Dans l'application du téléphone, tapez l'adresse
-  <code>ya5inq.github.io/infinite-media-player-site/arm64.apk</code> : elle s'écrit dans la case de la
-  télévision. Validez, puis <strong>Download</strong>.</li>
-  <li>Le fichier atterrit dans <em>Downloader / Downloads</em>. Ouvrez-le :
-  Android demande l'autorisation d'installer, puis l'installation démarre.</li>
-</ol>
-
-<p>Pour lui envoyer <strong>le fichier</strong> plutôt qu'une adresse :
-<strong>Apps2Fire</strong> (Google Play) l'envoie à la télévision et
-l'installe ; <strong>Send files to TV</strong> le dépose dans les
-téléchargements de la télévision, où l'application <strong>Files</strong>
-l'ouvre et l'installe — il faut alors autoriser <em>Files</em> à
-« Installer des applications inconnues ».</p>
-
-<p><strong>Sur iPhone et iPad</strong> — l'application officielle
-<strong>Amazon Fire TV</strong> existe aussi sur l'App Store : c'est elle qui
-sert de clavier à la télévision. Pour envoyer le fichier, la même application
-« Send files to TV » se trouve sur les deux boutiques (App Store :
-<em>Send files to Android TV</em> ; Google Play : <em>Send files to TV</em>) :
-installez-la sur le téléphone <em>et</em> sur la télévision, puis
-partagez le fichier depuis le téléphone.</p>
-
-<p><strong>Par câble USB</strong> — sur la télé, *Paramètres → My Fire TV →
-Developer options* → <em>USB debugging</em> à <em>On</em> (Fire OS), ou
-*Paramètres → À propos* puis sept fois sur le numéro de version (Android TV).
-Branchez, acceptez l'empreinte sur l'écran, puis :</p>
-
-<pre><code>adb install -r arm64.apk</code></pre>
-
-<p><strong>Sans câble</strong> — sur Fire OS, avec <em>ADB debugging</em>
-activé :</p>
-
-<pre><code>adb connect 192.168.1.42:5555      # l'adresse de la télé
-adb install -r arm64.apk</code></pre>
-
-<p><strong>Sans adb</strong> — copiez le `.apk` sur une clé USB et ouvrez-le
-avec le gestionnaire de fichiers de la télé. Android refuse par défaut
-d'installer une application venue de l'extérieur : il faut *Paramètres →
-Sécurité → Sources inconnues*, et, sur Fire OS et Android TV, cette
-autorisation se donne <strong>par application</strong> (<em>Unknown
-sources</em>, dans les détails de l'application qui ouvre le fichier).</p>
-
-<p>Une fois installée, l'application <strong>apparaît dans la liste des
-applications</strong> de la télévision, avec sa bannière. Elle se pilote à la
-manette.</p>
-
-
-<h2>🇫🇷 Et sur les autres plateformes ?</h2>
-
-<ul>
-  <li><strong>Téléphone et tablette Android</strong> — le Google Play.</li>
-  <li><strong>Fire TV</strong> — l'Amazon Appstore.</li>
-  <li><strong>iPhone et iPad</strong> — l'App Store.</li>
-  <li><strong>Windows</strong> — le Microsoft Store.</li>
-  <li><strong>macOS</strong> — en dehors de l'App Store, en image disque :
-  c'est la seule voie possible pour une application qui garde le droit
-  d'écrire dans le dossier que vous choisissez.</li>
-</ul>
-
-<h2>🇫🇷 Les mises à jour</h2>
-
-<p>L'application sait dire si une version plus récente est publiée. Dans
-l'écran « À propos », le bouton <strong>« Vérifier les mises à jour »</strong>
-demande à ce site quel est le numéro de version publié, et l'application
-répond : soit vous avez la dernière, soit une version plus récente existe,
-avec l'adresse où la prendre.</p>
-
-<p>La vérification n'a lieu <strong>que si vous la demandez</strong> : rien ne
-part de votre appareil tout seul. Elle lit un fichier public — et rien
-d'autre.</p>
-
-<hr>
-
-<h2 lang="en">🇬🇧 English version</h2>
-
-<p lang="en">The Android TV and Fire TV build of Infinite Media Player is
-available here as a signed APK. It is signed with the release key — the very
-same key the Google Play and Amazon Appstore builds use — so installing it
-now and updating it from a store later causes no problem.</p>
-
-<p lang="en">The application is <strong>free</strong> and asks for no account
-with the publisher: it uses the account of your own provider.</p>
-
-<p lang="en">Two files, one per architecture:
-<a href="https://ya5inq.github.io/infinite-media-player-site/arm64.apk"><strong>arm64.apk</strong></a>
-(32.9 MB — most Android TV devices and Fire TV sticks) and
-<a href="https://ya5inq.github.io/infinite-media-player-site/armv7.apk"><strong>armv7.apk</strong></a>
-(29.7 MB — 32-bit Fire TV sticks). To know which one your device needs:
-<code>adb shell getprop ro.product.cpu.abi</code> — <code>arm64-v8a</code> or
-<code>armeabi-v7a</code>. Checksums are published alongside the files:
-<a href="https://ya5inq.github.io/infinite-media-player-site/SHA256SUMS">SHA256SUMS</a>.</p>
-
-<p lang="en"><strong>These are not two applications.</strong> It is the same
-application, compiled twice: once for 64-bit processors, once for 32-bit
-processors. <strong>Install only one file</strong> — the one that matches your
-television.</p>
-
-<p lang="en">Install it with <code>adb install -r</code> over USB, with
-<code>adb connect</code> over the network, or from a USB stick — the last one
-requires allowing unknown sources for the file manager on the device.</p>
-
-<p lang="en">Short links, for typing on a TV remote — the very same files:
-<a href="https://ya5inq.github.io/infinite-media-player-site/arm64.apk"><code>ya5inq.github.io/infinite-media-player-site/arm64.apk</code></a>
-and <a href="https://ya5inq.github.io/infinite-media-player-site/armv7.apk"><code>ya5inq.github.io/infinite-media-player-site/armv7.apk</code></a>.
-On a Fire TV, install the <strong>Downloader</strong> app from the Amazon
-Appstore, then <em>Enter URL</em>.</p>
-
-<p lang="en"><strong>From your phone</strong> — install the official
-<strong>Amazon Fire TV</strong> app (Google Play, free); the phone and the
-television must be on the same Wi-Fi network. Open Downloader on the
-television, leave its <em>Enter URL</em> field ready, and type
-<code>ya5inq.github.io/infinite-media-player-site/arm64.apk</code> in the phone app: the text
-appears on the television. To send the <em>file</em> instead of an address,
-<strong>Apps2Fire</strong> sends it and installs it, and <strong>Send files
-to TV</strong> drops it into the television's downloads, where the
-<strong>Files</strong> app opens and installs it (allow <em>Files</em> to
-"install unknown apps").</p>
-
-<p lang="en"><strong>On iPhone and iPad</strong> — the official
-<strong>Amazon Fire TV</strong> app is on the App Store too, and it is the one
-that acts as the television's keyboard. To send the file, the same
-application is on both stores (App Store: <em>Send files to Android TV</em> ;
-Google Play: <em>Send files to TV</em>) — install it on the phone
-<em>and</em> on the television, then share the file from the phone.</p>
-
-
-<h2 lang="en">🇬🇧 Updates</h2>
-
-<p lang="en">The application can tell you whether a newer version has been
-published. In the « About » screen, the <strong>« Check for updates »</strong>
-button asks this site which version is published, and the application
-answers: either you have the latest one, or a newer version exists, with the
-address to get it.</p>
-
-<p lang="en">The check happens <strong>only if you ask for it</strong>:
-nothing leaves your device on its own. It reads one public file — and
-nothing else.</p>
-
+<header><a class="marque" href="https://infinite.yasin-avci.workers.dev/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 64" aria-hidden="true"><path d="M56 32 40 14C28 1 8 10 8 30v5c0 20 21 28 33 14L72 12q4-5 10-1l18 13q11 8 0 16L82 53q-6 4-10-1Z" fill="none" stroke="#E50914" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg> Infinite</a><a href="https://infinite.yasin-avci.workers.dev/aide">Aide</a></header>
+<main>
+<h1>Téléchargements</h1>
+<p>Retrouvez les versions et les plateformes disponibles sur le site officiel d’Infinite.</p>
+<a class="bouton" href="https://infinite.yasin-avci.workers.dev/applications">Voir les applications</a>
+<h2>Archives d’installation</h2>
+<p>Ces versions peuvent être plus anciennes que celle du site. Choisissez le fichier adapté au processeur de votre TV.</p>
+<a class="fichier" href="./arm64.apk" download><span>Android TV et Fire TV<small>64 bits · ARM64 · 33,1 Mo</small></span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+<a class="fichier" href="./armv7.apk" download><span>Android TV et Fire TV<small>32 bits · ARMv7 · 29,9 Mo</small></span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+<div class="liens"><a href="./SHA256SUMS">Empreintes SHA-256</a><a href="https://infinite.yasin-avci.workers.dev/licences">Licences</a></div>
+<h2>Sources des bibliothèques</h2><div class="liens"><a href="./source/infinite-source-android.tar.gz">Android</a><a href="./source/infinite-source-darwin.tar.gz">iPhone et iPad</a><a href="./source/infinite-source-windows.tar.gz">Windows</a></div>
 </main>
-
-<footer class="site-footer">
-  <div class="wrap">
-    <p>Éditeur : ya5inq</p>
-    <p>Contact : yasin.avci@snowpact.com</p>
-    <p>© 2026 Infinite Media Player — <a href="mentions-legales.html">mentions légales</a> · <a href="confidentialite.html">confidentialité</a> · <a href="conditions.html">conditions</a> · <a href="source.html">source</a> · <a href="licences.html">licences</a> · <a href="support.html">support</a> · <a href="abonnement.html">abonnement</a> · <a href="telecharger.html">téléchargement</a></p>
-  </div>
-</footer>
-
+<footer><a href="https://infinite.yasin-avci.workers.dev/confidentialite">Confidentialité</a><a href="https://infinite.yasin-avci.workers.dev/conditions">Conditions</a><a href="https://infinite.yasin-avci.workers.dev/mentions-legales">Mentions légales</a></footer>
 </body>
 </html>
